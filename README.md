@@ -1,8 +1,8 @@
 # Emberfall Duel
 
-[![make.fun competition](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun)
-[![rank](https://make.fun/badge/heruruben-hub/emberfall-duel-20261218/rank.svg)](https://make.fun)
-[![reward](https://make.fun/badge/heruruben-hub/emberfall-duel-20261218/reward.svg)](https://make.fun)
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/heruruben-hub/emberfall-duel-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/heruruben-hub/emberfall-duel-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 A turn-based card duel against **Vexalia, the Ash Oracle**, built for
 [make.fun](https://make.fun)'s best-card-game bounty.
