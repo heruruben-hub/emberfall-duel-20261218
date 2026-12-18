@@ -1,0 +1,45 @@
+/* Emberfall Duel — the cards themselves: suit colour + shape, cost, readable text */
+.card {
+  width: 156px; height: 238px; border-radius: 14px; position: relative; flex: none;
+  border: 3px solid; cursor: pointer; text-align: left; font-family: Georgia, serif;
+  padding: 10px 11px; color: #fff8ea; display: flex; flex-direction: column;
+  box-shadow: 0 10px 22px #000b; transition: transform .16s ease, box-shadow .16s ease;
+  animation: deal-in .4s ease backwards;
+}
+@keyframes deal-in { from { transform: translateY(46px) rotate(3deg); opacity: 0; } to { transform: none; opacity: 1; } }
+.card:hover:not(.unplayable) { transform: translateY(-20px) scale(1.05); box-shadow: 0 22px 34px #000d; z-index: 5; }
+.card.unplayable { filter: grayscale(.55) brightness(.72); cursor: not-allowed; }
+.card .cost {
+  position: absolute; top: -11px; left: -11px; width: 38px; height: 38px; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #ffe9a8, #f5a623 72%); color: #4a2c00;
+  font-size: 21px; font-weight: bold; display: flex; align-items: center; justify-content: center;
+  border: 2px solid #fff3d0; box-shadow: 0 4px 10px #000a; z-index: 2;
+}
+.card .key-hint {
+  position: absolute; top: -9px; right: -9px; width: 26px; height: 26px; border-radius: 7px;
+  background: #1c1228; color: #ffd9a0; border: 1px solid #8a6d3b; font-size: 14px; font-weight: bold;
+  display: flex; align-items: center; justify-content: center; z-index: 2;
+}
+.card .card-name { font-size: 17px; font-weight: bold; line-height: 1.15; min-height: 40px; padding-left: 20px; }
+.card .card-art {
+  height: 92px; border-radius: 10px; margin: 6px 0; display: flex; align-items: center; justify-content: center;
+  font-size: 54px; background: radial-gradient(circle at 50% 42%, #ffffff30, #00000055 75%);
+  border: 1px solid #ffffff3a; text-shadow: 0 3px 10px #000;
+}
+.card .card-suit { font-size: 13px; letter-spacing: 2px; font-weight: bold; text-transform: uppercase; }
+.card .card-text { font-size: 14.5px; line-height: 1.35; margin-top: 3px; }
+.card.ember { background: linear-gradient(165deg, #8a3410, #4d1a08 78%); border-color: #ff7a3c; }
+.card.tide  { background: linear-gradient(165deg, #0f5c74, #08303f 78%); border-color: #39c2d7; }
+.card.gale  { background: linear-gradient(165deg, #8a6a14, #4d3a08 78%); border-color: #ffd166; }
+.card.grove { background: linear-gradient(165deg, #2e6b3a, #16381e 78%); border-color: #7bd88a; }
+.card.ember .card-suit { color: #ffb08a; } .card.tide .card-suit { color: #9be7f5; }
+.card.gale .card-suit { color: #ffe9a8; } .card.grove .card-suit { color: #b8f0a8; }
+
+.card-back {
+  width: 46px; height: 64px; border-radius: 8px; border: 2px solid #c99ae0; flex: none;
+  background:
+    radial-gradient(circle at 50% 50%, #c99ae055 0 9px, transparent 10px),
+    repeating-linear-gradient(45deg, #3a2050 0 7px, #2a1238 7px 14px);
+  box-shadow: 0 5px 12px #000a; display: flex; align-items: center; justify-content: center;
+  color: #e8ccff; font-size: 19px; animation: deal-in .4s ease backwards;
+}

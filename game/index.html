@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Duel — a card duel against the Ash Oracle</title>
+<link rel="stylesheet" href="css/table.css">
+<link rel="stylesheet" href="css/cards.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">▲</span> EMBERFALL DUEL</div>
+    <div id="round-label">Round 1 · Your turn</div>
+    <div class="top-actions">
+      <button id="btn-help" title="Help (H)">? Help</button>
+      <button id="btn-mute" title="Mute (M)">♪ Sound on</button>
+      <button id="btn-restart" title="Restart duel">↻ Restart</button>
+    </div>
+  </header>
+
+  <section id="foe-zone" class="duelist foe">
+    <div class="portrait foe-portrait" id="foe-portrait"><span class="portrait-glyph">☾</span></div>
+    <div class="duelist-info">
+      <div class="duelist-name">Vexalia <span class="duelist-title">the Ash Oracle</span></div>
+      <div class="hp-row">
+        <div class="hp-bar"><div id="foe-hp-fill" class="hp-fill foe-fill"></div><span id="foe-hp-text" class="hp-text">30 / 30 HP</span></div>
+        <div id="foe-chips" class="chips"></div>
+      </div>
+      <div id="intent" class="intent"></div>
+    </div>
+    <div class="foe-hand-wrap">
+      <div id="foe-hand" class="foe-hand"></div>
+      <div id="foe-deck" class="deck-count"></div>
+    </div>
+  </section>
+
+  <section id="mid-zone">
+    <div id="combo-tracker"></div>
+    <div id="log" aria-live="polite"></div>
+    <div id="played-card"></div>
+  </section>
+
+  <section id="player-zone" class="duelist player">
+    <div class="portrait player-portrait" id="player-portrait"><span class="portrait-glyph">▲</span></div>
+    <div class="duelist-info">
+      <div class="duelist-name">You <span class="duelist-title">Emberfall Challenger</span></div>
+      <div class="hp-row">
+        <div class="hp-bar"><div id="player-hp-fill" class="hp-fill player-fill"></div><span id="player-hp-text" class="hp-text">30 / 30 HP</span></div>
+        <div id="player-chips" class="chips"></div>
+      </div>
+      <div id="energy-row"></div>
+    </div>
+    <div class="player-side">
+      <div id="player-deck" class="deck-count"></div>
+      <button id="btn-end" title="End turn (Enter)">End Turn ⏎</button>
+    </div>
+  </section>
+
+  <section id="hand-zone">
+    <div id="hand"></div>
+    <div id="hint">Click a card or press 1–7 · Enter ends turn · H help · M mute</div>
+  </section>
+
+  <div id="floaters"></div>
+
+  <div id="overlay" class="overlay hidden">
+    <div id="overlay-card"></div>
+  </div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
